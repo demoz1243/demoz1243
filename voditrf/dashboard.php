@@ -21,13 +21,13 @@ $requests = $stmt->fetchAll();
 <div class="container">
     <h2>Добро пожаловать, <?= htmlspecialchars($_SESSION['user_name']) ?>!</h2>
 
-    <!-- Слайдер -->
+    <!-- Слайдер с локальными изображениями -->
     <div class="slider">
         <div class="slides" id="slides">
-            <div class="slide" style="background-image: url('https://picsum.photos/id/1011/800/320');">Катер</div>
-            <div class="slide" style="background-image: url('https://picsum.photos/id/1015/800/320');">Яхта</div>
-            <div class="slide" style="background-image: url('https://picsum.photos/id/1035/800/320');">Круизный лайнер</div>
-            <div class="slide" style="background-image: url('https://picsum.photos/id/1043/800/320');">Обучение</div>
+            <div class="slide" style="background-image: url('img/kater.png');">Катер</div>
+            <div class="slide" style="background-image: url('img/yahta.png');">Яхта</div>
+            <div class="slide" style="background-image: url('img/lainer.png');">Круизный лайнер</div>
+            <div class="slide" style="background-image: url('img/obuchenie.png');">Обучение</div>
         </div>
         <button class="slider-btn prev" onclick="changeSlide(-1)">&#9664;</button>
         <button class="slider-btn next" onclick="changeSlide(1)">&#9654;</button>
