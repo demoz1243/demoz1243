@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="340" viewBox="0 0 700 340">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a6ebd"/>
+      <stop offset="1" stop-color="#084d85"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="340" fill="url(#sky)"/>
+  <circle cx="600" cy="70" r="40" fill="#ffffff" opacity=".25"/>
+  <circle cx="350" cy="180" r="60" fill="none" stroke="#fff" stroke-width="9" opacity=".95"/><circle cx="350" cy="180" r="14" fill="#fff"/><line x1="350" y1="180" x2="440.0" y2="180.0" stroke="#fff" stroke-width="7" opacity=".9"/><line x1="350" y1="180" x2="394.78139431025545" y2="258.06809030346153" stroke="#fff" stroke-width="7" opacity=".9"/><line x1="350" y1="180" x2="304.5638505860128" y2="257.6888429983986" stroke="#fff" stroke-width="7" opacity=".9"/><line x1="350" y1="180" x2="260.00011414452143" y2="180.1433387624838" stroke="#fff" stroke-width="7" opacity=".9"/><line x1="350" y1="180" x2="305.09432711304737" y2="102.00332992640001" stroke="#fff" stroke-width="7" opacity=".9"/><line x1="350" y1="180" x2="395.31236042619025" y2="102.2388915163433" stroke="#fff" stroke-width="7" opacity=".9"/>
+  <path d="M0 245 Q175 225 350 245 T700 245 V340 H0 Z" fill="#ffffff" opacity=".18"/>
+  <path d="M0 270 Q175 252 350 270 T700 270 V340 H0 Z" fill="#ffffff" opacity=".14"/>
+  <text x="350" y="315" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Водить.РФ</text>
+</svg>

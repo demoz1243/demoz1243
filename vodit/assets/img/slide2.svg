@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="340" viewBox="0 0 700 340">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#084d85"/>
+      <stop offset="1" stop-color="#0a6ebd"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="340" fill="url(#sky)"/>
+  <circle cx="600" cy="70" r="40" fill="#ffffff" opacity=".25"/>
+  <rect x="250" y="160" width="200" height="50" rx="6" fill="#fff" opacity=".95"/><rect x="270" y="120" width="160" height="42" fill="#fff" opacity=".85"/><circle cx="300" cy="180" r="5" fill="#0a6ebd"/><circle cx="330" cy="180" r="5" fill="#0a6ebd"/><circle cx="360" cy="180" r="5" fill="#0a6ebd"/><circle cx="390" cy="180" r="5" fill="#0a6ebd"/>
+  <path d="M0 245 Q175 225 350 245 T700 245 V340 H0 Z" fill="#ffffff" opacity=".18"/>
+  <path d="M0 270 Q175 252 350 270 T700 270 V340 H0 Z" fill="#ffffff" opacity=".14"/>
+  <text x="350" y="315" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Круизный лайнер</text>
+</svg>
